@@ -4,7 +4,13 @@
 
 #### 
 
-##### **Patch** 
+##### **Patch**
+
+##### **2026.12.29**
+
+* Fixed an issue with Wyvern's Psycho QTE in Battle Rush where floating cylinder models can be seen in the far background during the event.
+
+
 
 ##### **2026.11.14**
 
