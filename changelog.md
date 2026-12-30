@@ -4,27 +4,33 @@
 
 #### 
 
-##### **Patch**
+##### **Version 1.10**
 
-##### **2026.12.29**
+##### **2027.01.01**
+
+* Happy New Year!!!
+
+
+
+##### **β.08** - **2026.12.29**
 
 * Fixed an issue with Wyvern's Psycho QTE in Battle Rush where floating cylinder models can be seen in the far background during the event.
 
 
 
-##### **2026.11.14**
+##### **β.07** - **2026.11.14**
 
 * Fixed a small visual issue with edited variants of Riflebeast's Grand Slam.
 
 
 
-##### **2026.11.12**
+##### **β.06** - **2026.11.12**
 
 * Added a "Mod-Check" for QOL-Addons to disable Riflebeast's "Tackle Attack" when activated.
 
 
 
-##### **1.10 (2026.11.08)**
+##### **β.05** - **2026.11.08**
 
 **Formerly known as "Aggro Titans"**
 
